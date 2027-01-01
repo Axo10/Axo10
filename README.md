@@ -1,44 +1,103 @@
-# Hi 👋, I'm ARYAN
+<div align="center">
+<img src="https://www.gitskins.com/readme-assets/resume-wave.svg" width="100%" alt="" />
+<h1>ARYAN JENA</h1>
+<p><b>NOTHING JUST PLAYING GAMES AND TRYING TO DEVLOP SOMETHING SKILLFUL</b></p>
+<p><a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=Python%20%C2%B7%20JavaScript%20%C2%B7%20HTML%20%C2%B7%20CSS" alt="" /></a></p>
+<p><img src="https://img.shields.io/badge/Location-INDIA-4c1d95?style=flat&amp;labelColor=1e1b4b&amp;logo=googlemaps&amp;logoColor=white" alt="Location: INDIA" /></p>
+<p><a href="https://github.com/axo10"><img src="https://img.shields.io/badge/GitHub-Follow-24292f?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=github&amp;logoColor=white" alt="GitHub: Follow" /></a></p>
+<p><img src="https://komarev.com/ghpvc/?username=axo10&label=Profile%20views&color=7c3aed&style=flat" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/axo10?label=Followers&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub followers" />
+<img src="https://img.shields.io/github/stars/axo10?affiliations=OWNER&label=Stars&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub stars" /></p>
+</div>
 
-DEV. NAME-AXO
+## About
 
-### FRESHER WEB DEV 
+<table>
+<tbody>
+<tr><td align="left"><b>Based in</b></td><td align="left">INDIA</td></tr>
+<tr><td align="left"><b>Core stack</b></td><td align="left">Python · JavaScript · HTML · CSS · PowerShell · Batchfile</td></tr>
+<tr><td align="left"><b>On GitHub</b></td><td align="left">5 repositories · 2 stars · 24 contributions this year</td></tr>
+</tbody>
+</table>
 
+## Featured projects
 
+### <a href="https://github.com/Axo10/StudentManagementSystem">StudentManagementSystem</a>
 
-- 🔭 I'm currently working on **JUST BUILDING SKILLS IN LANGUAGES**
+<table>
+<tbody>
+<tr><td align="left"><b>Stack</b></td><td align="left">HTML</td></tr>
+<tr><td align="left"><b>Stars</b></td><td align="left">1</td></tr>
+<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/Axo10/StudentManagementSystem">StudentManagementSystem</a></td></tr>
+</tbody>
+</table>
 
-- 🌱 I'm currently learning **JAVA**
+### <a href="https://github.com/Axo10/CYBERGUARD">CYBERGUARD</a>
 
-- 💬 Ask me about **PYTHON**
+• Multi-Source Threat Analysis: Normalizes and inspects unstructured email text, SMS, URLs, image/audio forensic metrics, and authentication logs. • Explainable AI (XAI) Synthesis: Delivers plain-English situational reasoning instead of opaque black-box verdicts. • MITRE ATT&amp;CK Mapping: Correlates active events to adversary techniques
 
-- 📫 How to reach me **aryanjena931@gmail.com**
+<table>
+<tbody>
+<tr><td align="left"><b>Stack</b></td><td align="left">Python</td></tr>
+<tr><td align="left"><b>Stars</b></td><td align="left">1</td></tr>
+<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/Axo10/CYBERGUARD">CYBERGUARD</a></td></tr>
+</tbody>
+</table>
 
-- ⚡ Fun fact **I AM A LEARNER TRYING TO BE A CODER**
+### <a href="https://github.com/Axo10/REC-WEBPAGE">REC-WEBPAGE</a>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://github.com/axo10" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="axo10" height="30" width="40" /></a>
-<a href="https://instagram.com/onex.0110" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="onex.0110" height="30" width="40" /></a>
-<a href="https://discord.gg/aroxy0110" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="aroxy0110" height="30" width="40" /></a>
-</p>
+1st project
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/c" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=c" alt="c" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/dotnet" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=dotnet" alt="dotnet" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/flutter" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=flutter" alt="flutter" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/git" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/html5" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=html" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/java" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=java" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/javascript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=js" alt="javascript" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/nodejs" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=nodejs" alt="nodejs" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/php" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=php" alt="php" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/python" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/react" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=react" alt="react" width="40" height="40"/> </a></p>
+<table>
+<tbody>
+<tr><td align="left"><b>Stack</b></td><td align="left">HTML</td></tr>
+<tr><td align="left"><b>Stars</b></td><td align="left">0</td></tr>
+<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/Axo10/REC-WEBPAGE">REC-WEBPAGE</a></td></tr>
+</tbody>
+</table>
 
+### <a href="https://github.com/Axo10/SHOOTER_GAME">SHOOTER_GAME</a>
 
+JUST MY FIRST GAME IN HTML
 
-<!--
-**Axo10/Axo10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<table>
+<tbody>
+<tr><td align="left"><b>Stack</b></td><td align="left">JavaScript</td></tr>
+<tr><td align="left"><b>Stars</b></td><td align="left">0</td></tr>
+<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/Axo10/SHOOTER_GAME">SHOOTER_GAME</a></td></tr>
+</tbody>
+</table>
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Languages
+
+<p><img src="https://skillicons.dev/icons?i=python,javascript&theme=dark&perline=12" alt="Python, JavaScript" /></p>
+
+### Frontend
+
+<p><img src="https://skillicons.dev/icons?i=html,css&theme=dark&perline=12" alt="HTML, CSS" /></p>
+
+### Also
+
+<kbd>PowerShell</kbd> <kbd>Batchfile</kbd>
+
+## GitHub activity
+
+<table>
+<thead><tr><th align="right">Contributions (last year)</th><th align="right">Current streak</th><th align="right">Longest streak</th><th align="right">Stars</th><th align="right">Repositories</th></tr></thead>
+<tbody>
+<tr><td align="right">24</td><td align="right">0 days</td><td align="right">2 days</td><td align="right">2</td><td align="right">5</td></tr>
+</tbody>
+</table>
+
+<sub>Top languages</sub><br />
+<b>Python</b> 49% &nbsp;·&nbsp; <b>JavaScript</b> 20% &nbsp;·&nbsp; <b>HTML</b> 17% &nbsp;·&nbsp; <b>CSS</b> 13% &nbsp;·&nbsp; <b>PowerShell</b> 1%
+
+## Contact
+
+<a href="https://github.com/axo10">GitHub</a>
+
+<img src="https://www.gitskins.com/readme-assets/resume-wave-footer.svg" width="100%" alt="" />
+
+<sub>Résumé README · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=axo10">GitSkins</a></sub>
